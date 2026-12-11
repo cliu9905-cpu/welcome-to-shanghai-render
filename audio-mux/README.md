@@ -1,0 +1,1 @@
+42.000 s original score in AAC 48 kHz stereo plus title overlays and validated final mux script. The audio is already in its final delivery codec; use audio stream copy. Reassemble all fourteen segments in order. Package SHA-256 `d2b0639d8883e617d0d09700b71a324ed85e171162a7d7df96973fdc8eb4f4dc`. This is not a finished video.
